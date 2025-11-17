@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+{% include "head.html"%}
+
+<body>
+
+<header>
+        <h1>{{nome_pag}}</h1>
+        {% include "menu.html"%}
+</header>
+<h3>Account</h3>
+<main>
+ <form>
+    <label>Email:</label>
+    <input type="text" name="email">
+    <label>Password:</label>
+    <input type="text" name="password">
+ </form>
+ <br>
+ <button>Login / Create Account</button>
+
+ </main>
+
+</body>
+</html>
